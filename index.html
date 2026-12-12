@@ -137,7 +137,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <main id="top">
 <section class="hero"><div class="in">
  <div>
-  <span class="tag">All features included · plans from ₹699/month</span>
+  <span class="tag">All features included · plans from ₹699/month + GST</span>
   <h1>Sell, support and get paid on WhatsApp</h1>
   <p class="lead">PerfectChat puts every customer chat in one shared inbox, sends your products from your catalogue, takes orders and shares Razorpay payment links — so your team closes sales without leaving WhatsApp.</p>
   <div class="cta">
@@ -204,7 +204,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
  <p class="note">Every plan starts with a 14-day free trial with all features, no card needed. Cancel any time; your plan stays active until the end of the paid period.</p>
  <div class="meta" id="meta-charges">
   <h3>WhatsApp message charges (paid to Meta)</h3>
-  <p>Plan messages count what PerfectChat sends for you (bot and team replies, templates, order messages); incoming messages are free and unlimited. Need more in a busy month? Add 5,000 messages for ₹199. Separately, Meta charges per delivered message, by message type. Since 1 October 2026 this includes service messages (your replies inside the 24-hour customer window) after the first 1,000 each month. These charges are billed by Meta to your own Meta account — PerfectChat adds no markup.</p>
+  <p>Plan messages count what PerfectChat sends for you (bot and team replies, templates, order messages); incoming messages are free and unlimited. Need more in a busy month? Add 5,000 messages for ₹199 + GST. Separately, Meta charges per delivered message, by message type. Since 1 October 2026 this includes service messages (your replies inside the 24-hour customer window) after the first 1,000 each month. These charges are billed by Meta to your own Meta account — PerfectChat adds no markup.</p>
   <div style="overflow-x:auto"><table>
    <thead><tr><th>Message type</th><th>Example</th><th class="r">Meta rate per message (India)</th></tr></thead>
    <tbody>
@@ -254,9 +254,10 @@ const P=[
  {n:"Growth",d:"For businesses selling products on WhatsApp every day.",m:1499,y:14990,pop:1,f:[["20,000 messages a month",1],["5 users",1],["Everything in Starter",1],["20 automations",1],["Unlimited orders and payment links",1],["Email and WhatsApp support, reply within 1 working day",1]]},
  {n:"Pro",d:"For bigger teams with lots of conversations.",m:2299,y:22990,f:[["50,000 messages a month",1],["10 users",1],["Everything in Growth",1],["Unlimited automations",1],["Priority WhatsApp support: reply within 4 working hours (Mon–Sat, 10 am–7 pm IST)",1]]}];
 const rs=n=>"₹"+n.toLocaleString("en-IN");
+const rs2=n=>"₹"+n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
 const el=document.getElementById("plans");let c="m";
 function draw(){el.innerHTML=P.map(p=>{const a=p[c];return `<article class="pl${p.pop?" pop":""}"><div class="top"><h3>${p.n}</h3>${p.pop?'<span class="badge">Most popular</span>':""}</div><p class="d">${p.d}</p>
- <div class="amt">${rs(a)}<small> / ${c==="m"?"month":"year"}</small></div><p class="was">${c==="m"?"billed monthly":"billed yearly · 2 months free"}</p>
+ <div class="amt">${rs(a)}<small> + GST / ${c==="m"?"month":"year"}</small></div><p class="was">${c==="m"?"billed monthly":"billed yearly · 2 months free"} · ${rs2(Math.round(a*118)/100)} incl. 18% GST</p>
  <ul>${p.f.map(([t,on])=>`<li class="${on?"":"no"}">${t}</li>`).join("")}</ul><div class="sp"></div>
  <a class="btn ${p.pop?"b":"b"}" href="mailto:support@perfectchat.in?subject=PerfectChat%20${p.n}%20plan">Start with ${p.n}</a></article>`}).join("")}
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;c=b.dataset.c;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));draw()});
