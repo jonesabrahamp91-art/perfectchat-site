@@ -40,9 +40,9 @@
   </nav>
 <main>
 <h1>PerfectChat Privacy Policy</h1>
-<p><strong>Last updated:</strong> 12 December 2026</p>
+<p><strong>Last updated:</strong> 28 December 2026</p>
 <h2>1. Who we are</h2>
-<p>PerfectChat is a multi-business customer relationship management (CRM) platform, offered as software-as-a-service, for businesses that communicate with their customers on WhatsApp. Each business that uses PerfectChat gets its own separate workspace for its WhatsApp conversations, contacts, catalogue products and orders.</p>
+<p>PerfectChat is a multi-business customer relationship management (CRM) platform, offered as software-as-a-service, for businesses that communicate with their customers on WhatsApp and Instagram. Each business that uses PerfectChat gets its own separate workspace for its WhatsApp and Instagram conversations, contacts, catalogue products and orders.</p>
 <p>PerfectChat is provided by <strong>Jones Abraham P, sole proprietor of Tamil Jailer Enterprises</strong> (Udyam registration UDYAM-TN-37-0048366), trading as Perfect IT Solutions, at:</p>
 <p>2/467, Old Post Office Street, Karuthapillaiyur, Melaambur, Tenkasi – 627418, Tamil Nadu, India.</p>
 <p>In this policy, "we", "us" and "our" refer to the operator of PerfectChat. PerfectChat is available at <a href="https://app.perfectchat.in" target="_blank" rel="noopener noreferrer">https://app.perfectchat.in</a>.</p>
@@ -83,6 +83,17 @@
 <p>PerfectChat reads products when an owner or admin selects "Sync now", and reads a single product again after it is created or changed through PerfectChat. PerfectChat does not access catalogues the business did not share, and it will not connect a catalogue that is already connected to another PerfectChat workspace.</p>
 <h3>Using a catalogue on WhatsApp</h3>
 <p>A business can link its catalogue to its WhatsApp number. PerfectChat offers an option that asks Meta to make this link; the business can instead make the link in Meta's WhatsApp Manager and then confirm it in PerfectChat. Confirmation actions are recorded in an audit log.</p>
+<h3>Instagram connection</h3>
+<p>A business owner or admin selects "Connect Instagram" in PerfectChat (Channels). This opens Meta's login window, where the business chooses its business portfolio and the Instagram professional account it wants to connect, and approves the permissions requested (<code>instagram_basic</code>, <code>instagram_manage_messages</code> and <code>instagram_manage_comments</code>).</p>
+<p>PerfectChat uses this access only for the Instagram account the business connected, to:</p>
+<ul>
+<li>Read the account's ID and username, and the business's own recent posts and reels (caption, thumbnail, link and comment count), so the business can choose a post for a comment-reply rule.</li>
+<li>Subscribe the account to PerfectChat webhooks, so Direct messages and comments on the business's own posts reach the business's inbox.</li>
+<li>Read the name and username of a person who messages the business, so the business's team can see who they are chatting with.</li>
+<li>Send the replies that the business's users type in PerfectChat, and the automatic replies the business sets up (bots, order and payment messages), within Instagram's messaging rules.</li>
+<li>When the business has set a comment-reply rule: post the business's short public reply under a matching comment, and send the commenter one private message.</li>
+</ul>
+<p>PerfectChat does not publish, edit or delete the business's posts, and does not access Instagram accounts the business did not connect.</p>
 <p>Meta processes information under its own terms and privacy policy: <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer">https://www.facebook.com/privacy/policy</a>.</p>
 <p>PerfectChat receives information made available by Meta for the assets a business has authorised.</p>
 <h2>5. Information we process</h2>
@@ -93,6 +104,7 @@
 <li>Password hashes, not readable passwords.</li>
 <li>Invitation email addresses and roles.</li>
 <li>WhatsApp Business Account IDs, phone number IDs and display numbers.</li>
+<li>Instagram professional account IDs and usernames.</li>
 <li>Catalogue IDs and names, the IDs of the catalogues a business shared, business portfolio IDs, and which user made the connection.</li>
 <li>Connection status and connection dates.</li>
 <li>Meta access tokens, protected as described in section 8.</li>
@@ -101,8 +113,11 @@
 <p>Each business's customer information is held in that business's separate workspace. This may include:</p>
 <ul>
 <li>WhatsApp phone number and profile name supplied by Meta.</li>
+<li>For Instagram: the person's Instagram-scoped ID, name and username supplied by Meta.</li>
 <li>Names, email addresses, notes, tags and lead stages entered by business users.</li>
 <li>WhatsApp message text, type, direction, time and delivery or read status.</li>
+<li>Instagram Direct message text, type, direction and time.</li>
+<li>For comment replies: the comment ID, the post ID, the commenter's username and whether a reply was sent. PerfectChat does not store the text of comments.</li>
 <li>Orders, customer details, delivery addresses, items, amounts, payment status, courier and tracking details, and returns.</li>
 <li>Reminders and service requests recorded by the business.</li>
 </ul>
@@ -235,6 +250,8 @@
 <h2>11. Disconnecting and revoking access</h2>
 <h3>Catalogue</h3>
 <p>A business owner or admin can disconnect a Meta catalogue through PerfectChat. The stored catalogue access token is erased immediately and PerfectChat stops accessing the catalogue. Products already synced remain in the workspace until deleted. A business can also remove PerfectChat's access to its catalogue in Meta Business Settings.</p>
+<h3>Instagram</h3>
+<p>A business owner can disconnect Instagram in PerfectChat (Channels &gt; Instagram &gt; Disconnect). PerfectChat asks Meta to stop sending the account's messages and comments and erases the stored Instagram access token immediately. Existing chats and contacts stay in the workspace until the business deletes them or asks us to. A business can also remove PerfectChat's access in Meta Business Settings or in the Instagram app (Settings &gt; Website permissions &gt; Apps and websites).</p>
 <h3>WhatsApp</h3>
 <p>PerfectChat does not currently provide a self-service button to disconnect a WhatsApp account.</p>
 <p>A business can remove PerfectChat's access through Meta Business Settings or WhatsApp Manager and contact us to request removal of the stored WhatsApp connection and token.</p>
